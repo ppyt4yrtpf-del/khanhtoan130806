@@ -1,0 +1,21 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background: #f6f6f6;
+}
+
+#gridCanvas {
+    border: 2px solid black;
+    margin-top: 10px;
+}
+
+#buttons {
+    margin-top: 12px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 0 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
